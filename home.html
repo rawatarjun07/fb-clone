@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+  <link rel="stylesheet" href="styles/home.css">
+  <link rel="stylesheet" href="styles/common.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" />
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+  <script src="scripts/home.js"></script>
+</head>
+
+<body>
+  <div class="app-menu-bar">
+    <div class="app-logo">
+      <img src="assets/images/facebook-color-icon-2048x2048-bfly1vxr.png" alt="" height="50px" width="50px">
+    </div>
+    <div class="bar-options">
+      <p style="font-size:20px">&#127757;</p>
+      <a class="option-item" href="countries.html">Countries</a>
+      <p style="font-size:20px">&#129489;</p>
+      <a class="option-item" href="home.html">Users</a>
+      <!-- Assuming this is where you want to display the initials circle -->
+      <div id="initials-circle" class="initial-circle"></div>
+
+      <!-- Dropdown content for logout -->
+      <div id="dropdown-content" class="dropdown-content">
+        <a href="#" onclick="logout()">Logout</a>
+        <a class="show-dialog" onclick=" showDialog(currentUser.id)">Profile</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div style="width: 100%;padding: 0 10px;box-sizing: border-box;">
+    <div class="section-header" style="display: flex;align-items: center;height: 60px;">
+      <div class="app-title">Users</div>
+      <p style="font-size: 20px; margin-left: 33%;">&#128269	</p>
+      <input style="margin-left: auto;height: 30px;padding: 0 5px;border-radius: 5px;" type="text"
+        placeholder="Search for a user" oninput="searchUsers(this.value)">
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Id</th>
+          <th>First Name</th>
+          <th>Surname</th>
+          <th>Email</th>
+          <th>Birthdate</th>
+          <th>Gender</th>
+        </tr>
+      </thead>
+      <tbody id="user-details-body"></tbody>
+    </table>
+  </div>
+  <div class="back-drop" id="backdrop"></div>
+
+  <!-- This is your dynamic dialog container -->
+  <div id="dialogContainer"></div>
+
+  <div class="back-drop" id="backdrop"></div>
+
+  <!-- This is your dynamic dialog container -->
+  <div id="dialogContainer"></div>
+  <center>
+    <p style="position: fixed; padding: 15% 0 0 30%;"> <span id="address"></span></p>
+  </center>
+</body>
+
+</html>

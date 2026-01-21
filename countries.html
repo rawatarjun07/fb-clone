@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Countries</title>
+  <link rel="stylesheet" href="styles/common.css">
+  <link rel="stylesheet" href="styles/countries.css">
+  <script src="scripts/countries.js"></script>
+  
+</head>
+
+<body>
+  <div class="app-menu-bar">
+    <div class="bar-options">
+      <a class="option-item" href="countries.html">Countries</a>
+      <a class="option-item" href="home.html" target="_blank">Users</a>
+      <div class="app-btn" onclick="logout()">Logout</div>
+    </div>
+  </div>
+
+  <div class="app-content" >
+    <div class="app-title">Countries</div>
+    <table>
+      <thead>
+        <tr>
+          <th>Country Name</th>
+          <th>Official Name</th>
+          <th>Flag</th>
+        </tr>
+      </thead>
+      <tbody id="countriesTableBody"></tbody>
+    </table>
+    <center><p style="position: absolute;
+    padding: 0% 0 0 30%;"> <span id="address"></span></p></center>
+  </div>
+</body>
+
+</html>

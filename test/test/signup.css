@@ -1,0 +1,179 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+  }
+  
+  .container {
+    width: 400px;
+      background-color: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      margin: 60px 35%;
+  }
+  
+  .container-sign-up {
+    font-size: 32px;
+    font-weight: bold;
+  }
+  
+  .sign-up-text {
+    font-size: 18px;
+    color: #606770;
+  }
+  
+  hr {
+    border: none;
+    border-top: 1px solid #dddfe2;
+    margin: 20px 0;
+  }
+  
+  .sign-up-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .account-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .user-info {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .account-info {
+    display: contents;
+  }
+  
+  
+  .users-fname,
+  .users-sname,
+  .section-input-email,
+  .section-input-password {
+    width: 46%;
+    padding: 10px;
+    border: 1px solid #ccd0d5;
+    border-radius: 5px;
+    font-size: 14px;
+  }
+  
+  .section-input-email,
+  .section-input-password {
+    width: 95%;
+  }
+  
+  .birth-day {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  
+  .dob {
+    font-size: 12px;
+    color: #606770;
+  }
+  
+  .birthday-date,
+  .birthday-month,
+  .birthday-year {
+    padding: 10px;
+    border: 1px solid #ccd0d5;
+    border-radius: 5px;
+    font-size: 14px;
+    width: 32%;
+  }
+  
+  .user-gender-section {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  
+  .section-title {
+    font-size: 12px;
+    color: #606770;
+  }
+  
+  .gender {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .gender span {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+    border: 1px solid #ccd0d5;
+    padding: 10px;
+    border-radius: 10px;
+  }
+  
+  .gender label {
+    font-size: 14px;
+  }
+  
+  .gender input {
+    margin: 0;
+  }
+  
+  .submit-bt {
+    width: 100%;
+    padding: 10px;
+    background-color: #42b72a;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  .submit-bt:hover {
+    background-color: #36a420;
+  }
+  
+  .toast {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    z-index: 1000;
+    opacity: 0;
+    animation: fadeInOut 3s;
+  }
+  
+  .toast.success {
+    background-color: green;
+  }
+  
+  .toast.error {
+  
+    background-color: red;
+  }
+  
+  @keyframes fadeInOut {
+  
+    0%,
+    100% {
+      opacity: 0;
+    }
+  
+    10%,
+    90% {
+      opacity: 1;
+    }
+  }

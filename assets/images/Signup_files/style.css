@@ -1,0 +1,177 @@
+* {
+	font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+
+.container {
+	background-color: #ffffffd8;
+	margin: 100px 38%;
+	box-shadow: -10px -10px 15px rgba(0, 0, 0, 0.1),
+		10px 10px 15px rgba(0, 0, 0, 0.1);
+	width: 30%;
+	border-radius: 10px;
+}
+
+.container .container-section {
+	padding: 5px;
+}
+
+
+.container-sign-up {
+	color: #1c1e21;
+	font-family: SFProDisplay-Bold, Helvetica, Arial, sans-serif;
+	font-size: 32px;
+	line-height: 38px;
+	margin-top: 15px;
+	padding-left: 15px;
+	font-weight: bold;
+}
+
+
+.birth-day {
+	display: flex;
+	flex-direction: column;
+	width: 96%;
+	margin-left: 2%;
+}
+
+.users-fname {
+	margin-left: 2%;
+	height: 35px;
+	border-radius: 10px;
+	width: 45%;
+	background-color: ghostwhite;
+	border-color: #83838333;
+}
+
+.account-info {
+	width: 96%;
+	margin-left: 2%;
+	display: flex;
+	flex-direction: column;
+	margin-top: 10px;
+}
+
+.users-sname {
+	margin-right: 2%;
+	border-radius: 10px;
+	width: 45%;
+	height: 35px;
+	background-color: ghostwhite;
+	border-color: #83838333;
+}
+
+#birthday-date {
+	width: 32%;
+	height: 35px;
+	border-radius: 10px;
+}
+
+#birthday-month {
+	width: 32%;
+	height: 35px;
+	border-radius: 10px;
+
+}
+
+#birthday-year {
+	width: 33%;
+	height: 35px;
+	border-radius: 10px;
+
+}
+
+.dob {
+	font-size: 10px;
+	margin-top: 15px;
+}
+
+.user-gender {
+	display: flex;
+	flex-wrap: wrap;
+	margin: -8px -6px -6px;
+	width: 411px;
+	border-radius: 10px;
+}
+
+.section-input-email {
+
+	height: 35px;
+	border-radius: 10px;
+	background-color: ghostwhite;
+	border-color: #83838333;
+}
+
+.section-input-password {
+	margin-top: 10px;
+	height: 35px;
+	border-radius: 10px;
+	background-color: ghostwhite;
+	border-color: #83838333;
+}
+
+.user-gender-section {
+	display: flex;
+	flex-direction: column;
+	width: 96%;
+	margin-left: 2%;
+	border-radius: 10px;
+}
+
+.user-gender-section .section-item-female {
+	display: flex;
+	align-items: center;
+	border: 1px solid;
+	border-radius: 10px;
+	padding: 3px 5px;
+	width: 29%;
+}
+
+.section-item-male {
+	display: flex;
+	align-items: center;
+	border: 1px solid;
+	border-radius: 10px;
+	padding: 3px 5px;
+	width: 29%;
+
+}
+
+.section-item-custom {
+	display: flex;
+	align-items: center;
+	border: 1px solid;
+	border-radius: 10px;
+	padding: 3px 5px;
+	width: 31%;
+}
+
+.gender {
+	display: flex;
+	height: 35px;
+	justify-content: space-between;
+}
+
+.sign-up-text {
+	color: #606770;
+	font-family: SFProText-Regular, Helvetica, Arial, sans-serif;
+	font-size: 15px;
+	line-height: 24px;
+	margin-left: 15px;
+}
+
+.submit-bt {
+	background: none;
+	background-color: #00a400;
+	border: none;
+	border-radius: 6px;
+	box-shadow: none;
+	color: #fff;
+	font-size: 18px;
+	font-weight: 600;
+	height: 36px;
+	margin: 10px 30%;
+	padding: 0 32px;
+	text-shadow: none;
+}

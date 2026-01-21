@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset='utf-8'>
+  <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+  <title>Facebook</title>
+  <link rel="icon" type="image/png" href="images/facebook-color-icon-2048x2048-bfly1vxr.png">
+  <link rel="stylesheet" href="test/login.css">
+  <link rel="stylesheet" href="styles/common.css">
+  <link rel="icon" type="images/png" href="assets/images/Instagram_icon.png">
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+
+<body>
+  <div class="container" id="loginContainer">
+    <div class="container-left-side-branding">
+      <img class="branding-logo" src="D:\Personal\fb-clone\assets\images\headerfb.svg">
+
+      <div class="branding-title">Facebook helps you connect and share with the people in your life.</div>
+    </div>
+
+    <div class="container-right-side">
+      <div class="rs-login-section">
+        <input class="section-input-email" id="userName" type="text" placeholder="Email address or phone number" />
+        <input class="section-input-password" id="password" type="password" placeholder="Password" />
+        <button style="margin-top: 10px;" class="btn-primary" type="button" onclick="login()">Login</button>
+        <p class="forgotten"><a href="facebook.html" target="_blank">Forgotten password?</a></p>
+        <div class="h-r"></div>
+        <div style="margin-top: 30px;">
+          <a class="createnewaccount" href="signup1.html" target="_blank"><b>Create new account</b></a>
+        </div>
+      </div>
+      <div class="create-newpage"><a href="signup1.html" target="_blank">
+          <h6><b>Create a Page</b>
+        </a> for a celebrity, brand or
+        business.</h6>
+      </div>
+    </div>
+  </div>
+  
+  <script>
+    function login() {
+      let userName = document.getElementById("userName").value;
+      let password = document.getElementById("password").value;
+
+      // Check if both fields are filled
+      if (!userName || !password) {
+        alert("Please enter both email and password.");
+        return;
+      }
+
+      // Retrieve stored user data from signup
+      let storedUser = JSON.parse(localStorage.getItem('user'));
+
+      // Verify credentials
+      if (storedUser && storedUser.email === userName && storedUser.password === password) {
+        alert("Logged in successfully!");
+        // Proceed with login logic
+      } else {
+        alert("Invalid email or password.");
+      }
+    }
+  </script>
+
+
+  </script>
+</body>
+
+</html>

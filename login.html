@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Facebook</title>
+    <link rel="icon" type="image/png" href="images/facebook-color-icon-2048x2048-bfly1vxr.png">
+    <link rel="stylesheet" href="styles/login.css">
+    <link rel="stylesheet" href="styles/common.css">
+    <link rel="icon" type="images/png" href="assets/images/Instagram_icon.png">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+
+<body>
+    <div class="container" id="loginContainer">
+        <div class="container-left-side-branding">
+            <img class="branding-logo" src="assets/images/headerfb.svg">
+            <div class="branding-title">Facebook helps you connect and share with the people in your life.</div>
+        </div>
+
+        <div class="container-right-side">
+            <div class="rs-login-section">
+                <input class="section-input-email" id="userName" type="text"
+                    placeholder="Email address or phone number" />
+                <input class="section-input-password" id="password" type="password" placeholder="Password"
+                    onkeydown="handleKeyPress(event)" />
+                <button style="margin-top: 10px;" class="btn-primary" type="button" onclick="login()">Login</button>
+                <p class="forgotten"><a href="facebook.html" target="_blank">Forgotten password?</a></p>
+                <div class="h-r"></div>
+                <div style="margin-top: 30px;">
+                    <a class="createnewaccount" href="signup.html" target="_blank"><b>Create new account</b></a>
+                </div>
+            </div>
+            <div class="create-newpage"><a href="signup.html" target="_blank">
+                    <h6><b>Create a Page</b>
+                </a> for a celebrity, brand or
+                business.</h6>
+            </div>
+        </div>
+    </div>
+    <center>
+        <p> <span id="address"></span></p>
+    </center>
+    <div id="toast-container"></div>
+    <script src="./scripts/login.js"></script>
+</body>
+
+</html>

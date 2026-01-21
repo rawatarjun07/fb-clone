@@ -1,0 +1,20 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.app-title {
+
+    font-weight: 500;
+    font-size: 40px;
+    padding: 10px;
+    margin-left: 44%
+}
+
+.app-logo {
+    height: 55px;
+}
+
+.disabled {
+    opacity: 0.5;
+    pointer-events: none;
+}

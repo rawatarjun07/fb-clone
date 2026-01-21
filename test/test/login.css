@@ -1,0 +1,139 @@
+body {
+    font-family: sans-serif;
+    background-color: #f0f2f5;
+  }
+  
+  .container-left-side-branding {
+    width: 40%;
+    padding: 10% 1% 20% 15%;
+  }
+  
+  .branding-logo {
+    width: 50%;
+  }
+  
+  .branding-title {
+    font-size: 30px;
+    font-family: sans-serif;
+    padding-left: 28px;
+  }
+  
+  .container {
+    display: flex;
+  }
+  
+  .container-right-side {
+    padding: 7% 100px 0px 10px;
+    width: 25%;
+  }
+  
+  .rs-login-section {
+    background-color: #fff;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .1), 0 8px 16px rgba(0, 0, 0, .1);
+    box-sizing: border-box;
+    margin: 40px 0 0;
+    padding: 20px 0 28px;
+    width: 396px;
+    text-align: center;
+    display: grid;
+  }
+  
+  .section-input-email {
+    font-size: 17px;
+    padding: 3%;
+    margin: -3px 15px 12px;
+    border-radius: 10px;
+    border: 1px solid #cac5c5;
+  }
+  
+  .section-input-password {
+    font-size: 17px;
+    padding: 3%;
+    margin: -3px 15px 12px;
+    border-radius: 10px;
+    border: 1px solid #cac5c5;
+  }
+  
+  .btn-primary {
+    background-color: #0866ff;
+    border: none;
+    font-size: 20px;
+    color: white;
+    padding: 3%;
+    border-radius: 6px;
+    margin: 0 12px;
+    cursor: pointer;
+  }
+  
+  .forgotten {
+    font-size: 14px;
+    font-weight: 500;
+  }
+  
+  a {
+    text-decoration: none;
+    color: #0866ff;
+  }
+  
+  .createnewaccount {
+    cursor: pointer;
+    background-color: #42b72a;
+    color: #fff;
+    border-radius: 6px;
+    padding: 15px 30px;
+  }
+  
+  .h-r {
+    align-items: center;
+    border-bottom: 1px solid #dadde1;
+    display: flex;
+    margin: 12px 16px;
+    text-align: center;
+  }
+  
+  .create-newpage {
+    font-size: 20px;
+    text-align: center;
+    margin-left: 25px;
+  }
+  
+  #toast-container {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+  }
+  
+  .toast {
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    opacity: 0;
+    animation: fadeInOut 3s;
+  }
+  
+  .toast.success {
+    background-color: green;
+  }
+  
+  .toast.error {
+    background-color: red;
+  }
+  
+  @keyframes fadeInOut {
+  
+    0%,
+    100% {
+      opacity: 0;
+    }
+  
+    10%,
+    90% {
+      opacity: 1;
+    }
+  }

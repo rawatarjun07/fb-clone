@@ -1,0 +1,198 @@
+<html>
+
+<head>
+	<meta charset='utf-8'>
+	<meta http-equiv='X-UA-Compatible' content='IE=edge'>
+	<title>Signup</title>
+
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+	<link rel="stylesheet" href="test/signup.css">
+</head>
+
+
+
+<body>
+	<div class="container">
+		<div id="fieldError" style="color: red;"></div>
+		<div class="container-section">
+			<div class="container-sign-up">Sign Up</div>
+			<div class="sign-up-text">It's quick and easy</div>
+		</div>
+		<hr>
+		<div class="sign-up-section">
+			<form id="signup-form">
+				<div class="account-box">
+					<div class="user-info">
+						<input id="firstname" class="users-fname" type="text" placeholder="Firstname">
+						<input id="surname" class="users-sname" type="text" placeholder="Surname">
+					</div>
+					<div class="account-info">
+						<input id="email" class="section-input-email" type="text"
+							placeholder="Mobile number or Email address">
+						<input id="password" class="section-input-password" type="password" placeholder="Password">
+					</div>
+				</div>
+				<div class="birth-day">
+					<div class="dob">Date of Birth <a class="_58ms mlm" id="birthday-help" href="facebook.html"
+							title="Click for more information" role="button" aria-describedby="u_3_3_RP"><i
+								class="fa fa-question-circle" aria-hidden="true"></i></a></div>
+					<div>
+						<select id="birthdate" class="birthday-date">
+							<option value="" disabled selected>Day</option>
+							<option value="1">1</option>
+							<option value="2">2</option>
+							<option value="3">3</option>
+							<option value="4">4</option>
+							<option value="5">5</option>
+							<option value="6">6</option>
+							<option value="7">7</option>
+							<option value="8">8</option>
+							<option value="9">9</option>
+							<option value="10">10</option>
+							<option value="11">11</option>
+							<option value="12">12</option>
+							<option value="13">13</option>
+							<option value="14">14</option>
+							<option value="15">15</option>
+							<option value="16">16</option>
+							<option value="17">17</option>
+							<option value="18">18</option>
+							<option value="19">19</option>
+							<option value="20">20</option>
+							<option value="21">21</option>
+							<option value="22">22</option>
+							<option value="23">23</option>
+							<option value="24">24</option>
+							<option value="25">25</option>
+							<option value="26">26</option>
+							<option value="27">27</option>
+							<option value="28">28</option>
+							<option value="29">29</option>
+							<option value="30">30</option>
+							<option value="31">31</option>
+						</select>
+						<select id="birthmonth" class="birthday-month">
+							<option value="" disabled selected>Month</option>
+							<option value="1">Jan</option>
+							<option value="2">Feb</option>
+							<option value="3">Mar</option>
+							<option value="4">Apr</option>
+							<option value="5">May</option>
+							<option value="6">Jun</option>
+							<option value="7">Jul</option>
+							<option value="8">Aug</option>
+							<option value="9">Sep</option>
+							<option value="10">Oct</option>
+							<option value="11">Nov</option>
+							<option value="12">Dec</option>
+						</select>
+						<select id="birthyear" class="birthday-year">
+							<option value="" disabled selected>Year</option>
+							<option value="2025">2025</option>
+							<option value="2024">2024</option>
+							<option value="2023">2023</option>
+							<option value="2022">2022</option>
+							<option value="2021">2021</option>
+							<option value="2020">2020</option>
+							<option value="2019">2019</option>
+							<option value="2018">2018</option>
+							<option value="2017">2017</option>
+							<option value="2016">2016</option>
+							<option value="2015">2015</option>
+							<option value="2014">2014</option>
+							<option value="2013">2013</option>
+							<option value="2012">2012</option>
+							<option value="2011">2011</option>
+							<option value="2010">2010</option>
+							<option value="2009">2009</option>
+							<option value="2008">2008</option>
+							<option value="2007">2007</option>
+							<option value="2006">2006</option>
+							<option value="2005">2005</option>
+							<option value="2004">2004</option>
+							<option value="2003">2003</option>
+							<option value="2002">2002</option>
+						</select>
+					</div>
+				</div>
+				<div class="user-gender-section">
+					<div class="section-title">Gender <i class="fa fa-question-circle" aria-hidden="true"></i></div>
+					<div class="gender">
+						<span class="section-item-female">
+							<label> Female</label>
+							<input name="gender" type="radio" value="female">
+						</span>
+						<span class="section-item-male">
+							<label> Male</label>
+							<input name="gender" type="radio" value="male">
+						</span>
+						<span class="section-item-custom">
+							<label> Custom</label>
+							<input name="gender" type="radio" value="custom">
+						</span>
+					</div>
+				</div>
+				<div style="font-size: 10px; margin: 10px;">People who use our service may have uploaded your contact
+					information to Facebook.</div>
+				<div style="font-size: 10px; margin: 8px;">By clicking Sign Up, you agree to our Terms,<a
+						href="privacy-policy.html" target="_blank"> Privacy Policy </a>and Cookies Policy. You may
+					receive SMS
+					notifications from us and can opt out at any time.</div>
+				<button class="submit-bt" type="submit">Sign Up</button>
+			</form>
+		</div>
+
+	</div>
+
+	<script>
+		document.getElementById("signup-form").addEventListener("submit", function (event) {
+			event.preventDefault();
+
+			// Capture form data
+			let firstname = document.getElementById("firstname").value;
+			let surname = document.getElementById("surname").value;
+			let email = document.getElementById("email").value;
+			let password = document.getElementById("password").value;
+			let dob = document.getElementById("birthdate").value;
+
+			// Form validation
+			if (!firstname || !surname || !email || !password || !dob) {
+				document.getElementById("fieldError").innerHTML = "All fields should be filled!";
+				return;
+			}
+			if (password.length < 8) {
+				document.getElementById("fieldError").innerHTML = "Password should contain at least 8 characters.";
+				return;
+			}
+
+			// Clear error message if validation passes
+			document.getElementById("fieldError").innerHTML = "";
+
+			// Create user object
+			let user = {
+				firstname: firstname,
+				surname: surname,
+				email: email,
+				password: password,
+				dob: `${birthyear}-${birthmonth}-${birthdate}`,
+			};
+
+			// Retrieve existing users from localStorage, or initialize as an empty array if none exist
+			let users = JSON.parse(localStorage.getItem("users")) || [];
+ let newUser=[	]
+			// Add the new user to the users array
+			users.push(newUser);
+
+			// Store the updated users array back in localStorage
+			localStorage.setItem("users", JSON.stringify(users));
+			console.log("All users data stored:", users);
+
+			// Clear form fields
+			document.getElementById("signup-form").reset();
+		});
+
+	</script>
+
+</body>
+
+</html>
